@@ -1,0 +1,2967 @@
+[
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "GRASP",
+    "seed": 11,
+    "cost": 198.6,
+    "bks": 193.43,
+    "gap_pct": 2.6728,
+    "iterations": 14,
+    "mip_restarts": 14,
+    "pr_calls": 0,
+    "runtime_s": 15.1006,
+    "valid": true,
+    "history": [
+      [
+        1,
+        0.6929,
+        202.99
+      ],
+      [
+        3,
+        1.7816,
+        198.6
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "A-ILS-PR",
+    "seed": 11,
+    "cost": 192.33,
+    "bks": 193.43,
+    "gap_pct": -0.5687,
+    "iterations": 273,
+    "mip_restarts": 9,
+    "pr_calls": 134,
+    "runtime_s": 14.9868,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.3178,
+        194.66
+      ],
+      [
+        44,
+        4.2864,
+        193.88
+      ],
+      [
+        146,
+        10.4237,
+        192.33
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "GRASP",
+    "seed": 22,
+    "cost": 200.36,
+    "bks": 193.43,
+    "gap_pct": 3.5827,
+    "iterations": 13,
+    "mip_restarts": 12,
+    "pr_calls": 0,
+    "runtime_s": 15.0155,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.1372,
+        208.71
+      ],
+      [
+        2,
+        3.4002,
+        202.44
+      ],
+      [
+        3,
+        4.7643,
+        200.36
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "A-ILS-PR",
+    "seed": 22,
+    "cost": 187.77,
+    "bks": 193.43,
+    "gap_pct": -2.9261,
+    "iterations": 392,
+    "mip_restarts": 14,
+    "pr_calls": 192,
+    "runtime_s": 14.9824,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5816,
+        198.28
+      ],
+      [
+        0,
+        1.5899,
+        197.57
+      ],
+      [
+        0,
+        1.5991,
+        195.94
+      ],
+      [
+        3,
+        1.6678,
+        195.42
+      ],
+      [
+        4,
+        1.6909,
+        195.23
+      ],
+      [
+        8,
+        1.73,
+        192.98
+      ],
+      [
+        36,
+        2.9935,
+        192.48
+      ],
+      [
+        60,
+        4.5086,
+        187.77
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "GRASP",
+    "seed": 33,
+    "cost": 200.79,
+    "bks": 193.43,
+    "gap_pct": 3.805,
+    "iterations": 16,
+    "mip_restarts": 16,
+    "pr_calls": 0,
+    "runtime_s": 15.0214,
+    "valid": true,
+    "history": [
+      [
+        1,
+        0.9953,
+        202.45
+      ],
+      [
+        9,
+        8.154,
+        201.93
+      ],
+      [
+        12,
+        11.5187,
+        201.17
+      ],
+      [
+        13,
+        12.5018,
+        200.79
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "A-ILS-PR",
+    "seed": 33,
+    "cost": 190.15,
+    "bks": 193.43,
+    "gap_pct": -1.6957,
+    "iterations": 416,
+    "mip_restarts": 15,
+    "pr_calls": 207,
+    "runtime_s": 14.9803,
+    "valid": true,
+    "history": [
+      [
+        0,
+        0.8421,
+        200.34
+      ],
+      [
+        0,
+        0.844,
+        196.89
+      ],
+      [
+        6,
+        0.8776,
+        191.69
+      ],
+      [
+        58,
+        3.0877,
+        191.35
+      ],
+      [
+        157,
+        5.9604,
+        191.19
+      ],
+      [
+        203,
+        7.507,
+        190.15
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "GRASP",
+    "seed": 44,
+    "cost": 199.78,
+    "bks": 193.43,
+    "gap_pct": 3.2828,
+    "iterations": 11,
+    "mip_restarts": 11,
+    "pr_calls": 0,
+    "runtime_s": 15.0608,
+    "valid": true,
+    "history": [
+      [
+        1,
+        1.4253,
+        203.85
+      ],
+      [
+        2,
+        2.2951,
+        203.59
+      ],
+      [
+        3,
+        4.3295,
+        201.56
+      ],
+      [
+        6,
+        8.7587,
+        200.87
+      ],
+      [
+        8,
+        11.149,
+        199.78
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "A-ILS-PR",
+    "seed": 44,
+    "cost": 190.09,
+    "bks": 193.43,
+    "gap_pct": -1.7267,
+    "iterations": 199,
+    "mip_restarts": 8,
+    "pr_calls": 98,
+    "runtime_s": 14.9905,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.1187,
+        196.45
+      ],
+      [
+        9,
+        1.4058,
+        194.74
+      ],
+      [
+        9,
+        1.4205,
+        193.83
+      ],
+      [
+        10,
+        1.4546,
+        193.3
+      ],
+      [
+        10,
+        1.4709,
+        190.09
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "GRASP",
+    "seed": 55,
+    "cost": 197.67,
+    "bks": 193.43,
+    "gap_pct": 2.192,
+    "iterations": 12,
+    "mip_restarts": 12,
+    "pr_calls": 0,
+    "runtime_s": 15.0457,
+    "valid": true,
+    "history": [
+      [
+        1,
+        1.5071,
+        208.18
+      ],
+      [
+        2,
+        2.8455,
+        203.53
+      ],
+      [
+        4,
+        5.7142,
+        199.33
+      ],
+      [
+        10,
+        12.9264,
+        197.67
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf9",
+    "nodes": 40,
+    "arcs": 1200,
+    "relations": 909054,
+    "algorithm": "A-ILS-PR",
+    "seed": 55,
+    "cost": 192.0,
+    "bks": 193.43,
+    "gap_pct": -0.7393,
+    "iterations": 245,
+    "mip_restarts": 8,
+    "pr_calls": 122,
+    "runtime_s": 14.9868,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.6498,
+        201.07
+      ],
+      [
+        0,
+        1.7065,
+        200.65
+      ],
+      [
+        2,
+        1.7523,
+        196.38
+      ],
+      [
+        17,
+        2.2685,
+        196.1
+      ],
+      [
+        39,
+        4.5587,
+        195.16
+      ],
+      [
+        42,
+        4.6184,
+        194.35
+      ],
+      [
+        59,
+        4.9635,
+        193.92
+      ],
+      [
+        139,
+        10.8888,
+        193.24
+      ],
+      [
+        161,
+        12.5904,
+        192.0
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "GRASP",
+    "seed": 11,
+    "cost": 295.16,
+    "bks": 286.13,
+    "gap_pct": 3.1559,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.2422,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.3419,
+        299.06
+      ],
+      [
+        2,
+        4.599,
+        296.97
+      ],
+      [
+        5,
+        11.3171,
+        295.16
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "A-ILS-PR",
+    "seed": 11,
+    "cost": 289.56,
+    "bks": 286.13,
+    "gap_pct": 1.1988,
+    "iterations": 50,
+    "mip_restarts": 6,
+    "pr_calls": 27,
+    "runtime_s": 15.0012,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.8693,
+        301.38
+      ],
+      [
+        1,
+        2.0022,
+        296.57
+      ],
+      [
+        3,
+        2.1202,
+        295.71
+      ],
+      [
+        3,
+        2.1681,
+        295.7
+      ],
+      [
+        4,
+        2.2491,
+        292.0
+      ],
+      [
+        8,
+        2.7527,
+        291.26
+      ],
+      [
+        8,
+        2.7954,
+        290.49
+      ],
+      [
+        37,
+        13.2728,
+        289.56
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "GRASP",
+    "seed": 22,
+    "cost": 300.55,
+    "bks": 286.13,
+    "gap_pct": 5.0397,
+    "iterations": 8,
+    "mip_restarts": 6,
+    "pr_calls": 0,
+    "runtime_s": 15.1853,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.4262,
+        301.71
+      ],
+      [
+        4,
+        9.4167,
+        300.87
+      ],
+      [
+        5,
+        11.6754,
+        300.55
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "A-ILS-PR",
+    "seed": 22,
+    "cost": 291.38,
+    "bks": 286.13,
+    "gap_pct": 1.8348,
+    "iterations": 62,
+    "mip_restarts": 5,
+    "pr_calls": 32,
+    "runtime_s": 15.0006,
+    "valid": true,
+    "history": [
+      [
+        0,
+        2.1112,
+        308.11
+      ],
+      [
+        1,
+        2.34,
+        300.79
+      ],
+      [
+        2,
+        2.447,
+        294.08
+      ],
+      [
+        7,
+        3.0999,
+        293.42
+      ],
+      [
+        26,
+        8.9042,
+        291.38
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "GRASP",
+    "seed": 33,
+    "cost": 294.21,
+    "bks": 286.13,
+    "gap_pct": 2.8239,
+    "iterations": 7,
+    "mip_restarts": 6,
+    "pr_calls": 0,
+    "runtime_s": 15.055,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.5383,
+        299.14
+      ],
+      [
+        2,
+        4.9832,
+        297.41
+      ],
+      [
+        3,
+        7.2857,
+        294.86
+      ],
+      [
+        6,
+        14.1467,
+        294.21
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "A-ILS-PR",
+    "seed": 33,
+    "cost": 286.72,
+    "bks": 286.13,
+    "gap_pct": 0.2062,
+    "iterations": 45,
+    "mip_restarts": 6,
+    "pr_calls": 22,
+    "runtime_s": 15.0028,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.4749,
+        296.51
+      ],
+      [
+        3,
+        1.7715,
+        295.22
+      ],
+      [
+        10,
+        2.5535,
+        289.46
+      ],
+      [
+        10,
+        2.6124,
+        286.72
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "GRASP",
+    "seed": 44,
+    "cost": 299.64,
+    "bks": 286.13,
+    "gap_pct": 4.7216,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.215,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.3782,
+        303.63
+      ],
+      [
+        2,
+        4.6886,
+        302.74
+      ],
+      [
+        4,
+        9.2125,
+        299.64
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "A-ILS-PR",
+    "seed": 44,
+    "cost": 289.67,
+    "bks": 286.13,
+    "gap_pct": 1.2372,
+    "iterations": 43,
+    "mip_restarts": 6,
+    "pr_calls": 22,
+    "runtime_s": 15.0017,
+    "valid": true,
+    "history": [
+      [
+        0,
+        2.1707,
+        307.32
+      ],
+      [
+        1,
+        2.2974,
+        302.05
+      ],
+      [
+        1,
+        2.3249,
+        299.37
+      ],
+      [
+        3,
+        2.5399,
+        292.7
+      ],
+      [
+        36,
+        14.4445,
+        289.67
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "GRASP",
+    "seed": 55,
+    "cost": 295.4,
+    "bks": 286.13,
+    "gap_pct": 3.2398,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.2092,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.3523,
+        303.83
+      ],
+      [
+        2,
+        4.6432,
+        300.99
+      ],
+      [
+        4,
+        8.8189,
+        297.63
+      ],
+      [
+        5,
+        11.0557,
+        295.4
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf15",
+    "nodes": 60,
+    "arcs": 2700,
+    "relations": 4527944,
+    "algorithm": "A-ILS-PR",
+    "seed": 55,
+    "cost": 289.88,
+    "bks": 286.13,
+    "gap_pct": 1.3106,
+    "iterations": 59,
+    "mip_restarts": 5,
+    "pr_calls": 30,
+    "runtime_s": 15.0015,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.9134,
+        301.59
+      ],
+      [
+        1,
+        2.0549,
+        300.16
+      ],
+      [
+        4,
+        2.3691,
+        296.52
+      ],
+      [
+        12,
+        3.1296,
+        295.63
+      ],
+      [
+        13,
+        3.2086,
+        291.43
+      ],
+      [
+        46,
+        13.8495,
+        289.88
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "GRASP",
+    "seed": 11,
+    "cost": 84.7,
+    "bks": 78.65,
+    "gap_pct": 7.6923,
+    "iterations": 9,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.0857,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.2326,
+        88.79
+      ],
+      [
+        5,
+        10.4397,
+        87.8
+      ],
+      [
+        6,
+        12.5131,
+        84.7
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "A-ILS-PR",
+    "seed": 11,
+    "cost": 86.36,
+    "bks": 78.65,
+    "gap_pct": 9.8029,
+    "iterations": 38,
+    "mip_restarts": 5,
+    "pr_calls": 19,
+    "runtime_s": 15.0047,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.755,
+        108.81
+      ],
+      [
+        0,
+        2.0784,
+        105.92
+      ],
+      [
+        2,
+        3.0282,
+        89.52
+      ],
+      [
+        6,
+        3.5546,
+        89.02
+      ],
+      [
+        11,
+        4.6019,
+        86.36
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "GRASP",
+    "seed": 22,
+    "cost": 84.7,
+    "bks": 78.65,
+    "gap_pct": 7.6923,
+    "iterations": 8,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.0248,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.1471,
+        91.92
+      ],
+      [
+        3,
+        6.2819,
+        84.7
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "A-ILS-PR",
+    "seed": 22,
+    "cost": 81.32,
+    "bks": 78.65,
+    "gap_pct": 3.3948,
+    "iterations": 155,
+    "mip_restarts": 7,
+    "pr_calls": 77,
+    "runtime_s": 14.9839,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.7649,
+        108.81
+      ],
+      [
+        0,
+        2.1079,
+        105.92
+      ],
+      [
+        4,
+        2.9088,
+        100.3
+      ],
+      [
+        13,
+        3.6977,
+        92.05
+      ],
+      [
+        13,
+        3.7032,
+        92.04
+      ],
+      [
+        28,
+        5.688,
+        85.49
+      ],
+      [
+        28,
+        5.6945,
+        82.49
+      ],
+      [
+        30,
+        5.7421,
+        82.39
+      ],
+      [
+        90,
+        12.74,
+        81.98
+      ],
+      [
+        90,
+        12.7422,
+        81.32
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "GRASP",
+    "seed": 33,
+    "cost": 79.68,
+    "bks": 78.65,
+    "gap_pct": 1.3096,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0045,
+    "valid": true,
+    "history": [
+      [
+        8,
+        15.0045,
+        79.68
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "A-ILS-PR",
+    "seed": 33,
+    "cost": 81.49,
+    "bks": 78.65,
+    "gap_pct": 3.6109,
+    "iterations": 172,
+    "mip_restarts": 8,
+    "pr_calls": 85,
+    "runtime_s": 14.9801,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5213,
+        82.88
+      ],
+      [
+        15,
+        3.4963,
+        82.56
+      ],
+      [
+        55,
+        7.4956,
+        81.49
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "GRASP",
+    "seed": 44,
+    "cost": 82.29,
+    "bks": 78.65,
+    "gap_pct": 4.6281,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0052,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.016,
+        84.9
+      ],
+      [
+        2,
+        4.0256,
+        82.29
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "A-ILS-PR",
+    "seed": 44,
+    "cost": 82.39,
+    "bks": 78.65,
+    "gap_pct": 4.7552,
+    "iterations": 157,
+    "mip_restarts": 8,
+    "pr_calls": 76,
+    "runtime_s": 14.9862,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5195,
+        84.77
+      ],
+      [
+        0,
+        1.5347,
+        84.17
+      ],
+      [
+        16,
+        3.4886,
+        83.32
+      ],
+      [
+        106,
+        13.7199,
+        82.39
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "GRASP",
+    "seed": 55,
+    "cost": 79.76,
+    "bks": 78.65,
+    "gap_pct": 1.4113,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.006,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0156,
+        79.76
+      ]
+    ]
+  },
+  {
+    "dataset": "C1",
+    "instance": "grf18",
+    "nodes": 60,
+    "arcs": 1800,
+    "relations": 53472,
+    "algorithm": "A-ILS-PR",
+    "seed": 55,
+    "cost": 81.87,
+    "bks": 78.65,
+    "gap_pct": 4.0941,
+    "iterations": 160,
+    "mip_restarts": 8,
+    "pr_calls": 78,
+    "runtime_s": 15.0004,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5249,
+        85.42
+      ],
+      [
+        15,
+        3.4338,
+        85.3
+      ],
+      [
+        30,
+        5.4098,
+        81.87
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "GRASP",
+    "seed": 11,
+    "cost": 61.03,
+    "bks": 60.89,
+    "gap_pct": 0.2299,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0053,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0239,
+        61.03
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "A-ILS-PR",
+    "seed": 11,
+    "cost": 60.56,
+    "bks": 60.89,
+    "gap_pct": -0.542,
+    "iterations": 482,
+    "mip_restarts": 23,
+    "pr_calls": 240,
+    "runtime_s": 14.9826,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5192,
+        61.14
+      ],
+      [
+        1,
+        1.5442,
+        61.0
+      ],
+      [
+        9,
+        1.6186,
+        60.87
+      ],
+      [
+        10,
+        1.6256,
+        60.86
+      ],
+      [
+        13,
+        1.6546,
+        60.84
+      ],
+      [
+        13,
+        1.6616,
+        60.83
+      ],
+      [
+        19,
+        1.7091,
+        60.82
+      ],
+      [
+        23,
+        1.7499,
+        60.79
+      ],
+      [
+        23,
+        1.7594,
+        60.68
+      ],
+      [
+        61,
+        2.8401,
+        60.62
+      ],
+      [
+        172,
+        7.933,
+        60.6
+      ],
+      [
+        187,
+        8.1318,
+        60.56
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "GRASP",
+    "seed": 22,
+    "cost": 61.07,
+    "bks": 60.89,
+    "gap_pct": 0.2956,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0032,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0248,
+        61.07
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "A-ILS-PR",
+    "seed": 22,
+    "cost": 60.71,
+    "bks": 60.89,
+    "gap_pct": -0.2956,
+    "iterations": 467,
+    "mip_restarts": 21,
+    "pr_calls": 229,
+    "runtime_s": 14.9832,
+    "valid": true,
+    "history": [
+      [
+        0,
+        0.8896,
+        61.15
+      ],
+      [
+        5,
+        0.935,
+        61.1
+      ],
+      [
+        11,
+        0.9848,
+        61.0
+      ],
+      [
+        12,
+        0.9926,
+        60.93
+      ],
+      [
+        13,
+        1.001,
+        60.92
+      ],
+      [
+        13,
+        1.0072,
+        60.88
+      ],
+      [
+        50,
+        2.8245,
+        60.83
+      ],
+      [
+        50,
+        2.8314,
+        60.81
+      ],
+      [
+        90,
+        3.8923,
+        60.79
+      ],
+      [
+        91,
+        3.8979,
+        60.78
+      ],
+      [
+        91,
+        3.8994,
+        60.75
+      ],
+      [
+        310,
+        14.0261,
+        60.74
+      ],
+      [
+        424,
+        14.762,
+        60.73
+      ],
+      [
+        424,
+        14.7632,
+        60.71
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "GRASP",
+    "seed": 33,
+    "cost": 61.16,
+    "bks": 60.89,
+    "gap_pct": 0.4434,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0062,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0202,
+        61.16
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "A-ILS-PR",
+    "seed": 33,
+    "cost": 60.8,
+    "bks": 60.89,
+    "gap_pct": -0.1478,
+    "iterations": 470,
+    "mip_restarts": 21,
+    "pr_calls": 230,
+    "runtime_s": 14.9827,
+    "valid": true,
+    "history": [
+      [
+        0,
+        0.1633,
+        61.26
+      ],
+      [
+        1,
+        0.1834,
+        61.23
+      ],
+      [
+        1,
+        0.1853,
+        61.16
+      ],
+      [
+        9,
+        0.229,
+        60.97
+      ],
+      [
+        9,
+        0.2311,
+        60.9
+      ],
+      [
+        378,
+        14.4695,
+        60.88
+      ],
+      [
+        408,
+        14.6337,
+        60.84
+      ],
+      [
+        411,
+        14.6506,
+        60.81
+      ],
+      [
+        452,
+        14.91,
+        60.8
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "GRASP",
+    "seed": 44,
+    "cost": 61.14,
+    "bks": 60.89,
+    "gap_pct": 0.4106,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0086,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0172,
+        61.92
+      ],
+      [
+        3,
+        6.0415,
+        61.24
+      ],
+      [
+        4,
+        8.0574,
+        61.21
+      ],
+      [
+        7,
+        13.1809,
+        61.14
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "A-ILS-PR",
+    "seed": 44,
+    "cost": 60.67,
+    "bks": 60.89,
+    "gap_pct": -0.3613,
+    "iterations": 621,
+    "mip_restarts": 31,
+    "pr_calls": 302,
+    "runtime_s": 14.9833,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5137,
+        61.82
+      ],
+      [
+        0,
+        1.5179,
+        61.47
+      ],
+      [
+        0,
+        1.5236,
+        61.05
+      ],
+      [
+        8,
+        1.582,
+        60.96
+      ],
+      [
+        8,
+        1.5872,
+        60.95
+      ],
+      [
+        10,
+        1.5995,
+        60.9
+      ],
+      [
+        24,
+        1.7363,
+        60.87
+      ],
+      [
+        76,
+        2.6684,
+        60.84
+      ],
+      [
+        102,
+        3.4323,
+        60.83
+      ],
+      [
+        118,
+        4.7124,
+        60.78
+      ],
+      [
+        204,
+        7.6219,
+        60.73
+      ],
+      [
+        451,
+        14.101,
+        60.71
+      ],
+      [
+        576,
+        14.7834,
+        60.7
+      ],
+      [
+        600,
+        14.9022,
+        60.67
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "GRASP",
+    "seed": 55,
+    "cost": 61.25,
+    "bks": 60.89,
+    "gap_pct": 0.5912,
+    "iterations": 9,
+    "mip_restarts": 9,
+    "pr_calls": 0,
+    "runtime_s": 15.0023,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0111,
+        62.2
+      ],
+      [
+        2,
+        4.0212,
+        61.87
+      ],
+      [
+        4,
+        8.0715,
+        61.26
+      ],
+      [
+        5,
+        8.8463,
+        61.25
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf114",
+    "nodes": 66,
+    "arcs": 594,
+    "relations": 34640,
+    "algorithm": "A-ILS-PR",
+    "seed": 55,
+    "cost": 60.67,
+    "bks": 60.89,
+    "gap_pct": -0.3613,
+    "iterations": 536,
+    "mip_restarts": 29,
+    "pr_calls": 261,
+    "runtime_s": 14.9815,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5149,
+        61.29
+      ],
+      [
+        2,
+        1.545,
+        61.2
+      ],
+      [
+        2,
+        1.5501,
+        61.05
+      ],
+      [
+        3,
+        1.5544,
+        60.99
+      ],
+      [
+        18,
+        1.6864,
+        60.95
+      ],
+      [
+        19,
+        1.6922,
+        60.9
+      ],
+      [
+        50,
+        2.0591,
+        60.86
+      ],
+      [
+        70,
+        2.9235,
+        60.72
+      ],
+      [
+        190,
+        6.0675,
+        60.7
+      ],
+      [
+        208,
+        7.7252,
+        60.69
+      ],
+      [
+        221,
+        7.8537,
+        60.67
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "GRASP",
+    "seed": 11,
+    "cost": 101.26,
+    "bks": 100.97,
+    "gap_pct": 0.2872,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0051,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0533,
+        102.35
+      ],
+      [
+        2,
+        4.0962,
+        102.31
+      ],
+      [
+        3,
+        6.1477,
+        102.04
+      ],
+      [
+        5,
+        10.2538,
+        101.26
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "A-ILS-PR",
+    "seed": 11,
+    "cost": 101.0,
+    "bks": 100.97,
+    "gap_pct": 0.0297,
+    "iterations": 170,
+    "mip_restarts": 11,
+    "pr_calls": 85,
+    "runtime_s": 14.9857,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5441,
+        106.09
+      ],
+      [
+        0,
+        1.5855,
+        104.23
+      ],
+      [
+        4,
+        1.7516,
+        103.53
+      ],
+      [
+        12,
+        1.9184,
+        103.48
+      ],
+      [
+        14,
+        1.961,
+        103.27
+      ],
+      [
+        27,
+        2.3759,
+        103.15
+      ],
+      [
+        39,
+        4.2588,
+        102.03
+      ],
+      [
+        39,
+        4.3069,
+        101.82
+      ],
+      [
+        40,
+        4.3608,
+        101.76
+      ],
+      [
+        41,
+        4.3883,
+        101.08
+      ],
+      [
+        41,
+        4.4054,
+        101.03
+      ],
+      [
+        60,
+        5.1753,
+        101.0
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "GRASP",
+    "seed": 22,
+    "cost": 101.78,
+    "bks": 100.97,
+    "gap_pct": 0.8022,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0051,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.1148,
+        110.01
+      ],
+      [
+        2,
+        4.1614,
+        102.59
+      ],
+      [
+        3,
+        6.2122,
+        101.97
+      ],
+      [
+        6,
+        12.4953,
+        101.78
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "A-ILS-PR",
+    "seed": 22,
+    "cost": 100.88,
+    "bks": 100.97,
+    "gap_pct": -0.0891,
+    "iterations": 177,
+    "mip_restarts": 11,
+    "pr_calls": 89,
+    "runtime_s": 14.9857,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5573,
+        101.39
+      ],
+      [
+        2,
+        1.7049,
+        101.32
+      ],
+      [
+        2,
+        1.7249,
+        101.24
+      ],
+      [
+        6,
+        1.8157,
+        101.18
+      ],
+      [
+        8,
+        1.9044,
+        101.15
+      ],
+      [
+        10,
+        1.9502,
+        101.13
+      ],
+      [
+        10,
+        1.9667,
+        101.1
+      ],
+      [
+        14,
+        2.0573,
+        101.03
+      ],
+      [
+        15,
+        2.0854,
+        100.99
+      ],
+      [
+        57,
+        5.1206,
+        100.96
+      ],
+      [
+        82,
+        7.6925,
+        100.9
+      ],
+      [
+        82,
+        7.7187,
+        100.89
+      ],
+      [
+        106,
+        10.2518,
+        100.88
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "GRASP",
+    "seed": 33,
+    "cost": 101.28,
+    "bks": 100.97,
+    "gap_pct": 0.307,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0052,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0485,
+        102.04
+      ],
+      [
+        2,
+        4.104,
+        101.45
+      ],
+      [
+        3,
+        6.1556,
+        101.28
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "A-ILS-PR",
+    "seed": 33,
+    "cost": 100.92,
+    "bks": 100.97,
+    "gap_pct": -0.0495,
+    "iterations": 179,
+    "mip_restarts": 11,
+    "pr_calls": 90,
+    "runtime_s": 14.9876,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5475,
+        101.75
+      ],
+      [
+        0,
+        1.5861,
+        101.59
+      ],
+      [
+        0,
+        1.6546,
+        101.56
+      ],
+      [
+        1,
+        1.6812,
+        101.36
+      ],
+      [
+        2,
+        1.7315,
+        101.21
+      ],
+      [
+        3,
+        1.7857,
+        101.2
+      ],
+      [
+        3,
+        1.8126,
+        101.16
+      ],
+      [
+        4,
+        1.8302,
+        101.12
+      ],
+      [
+        4,
+        1.8572,
+        101.11
+      ],
+      [
+        8,
+        1.9713,
+        101.07
+      ],
+      [
+        28,
+        2.6538,
+        101.04
+      ],
+      [
+        28,
+        2.6792,
+        101.02
+      ],
+      [
+        54,
+        5.197,
+        101.01
+      ],
+      [
+        57,
+        5.3007,
+        101.0
+      ],
+      [
+        58,
+        5.3473,
+        100.95
+      ],
+      [
+        78,
+        7.65,
+        100.94
+      ],
+      [
+        136,
+        12.9648,
+        100.92
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "GRASP",
+    "seed": 44,
+    "cost": 101.29,
+    "bks": 100.97,
+    "gap_pct": 0.3169,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0075,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0442,
+        101.39
+      ],
+      [
+        4,
+        8.3905,
+        101.29
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "A-ILS-PR",
+    "seed": 44,
+    "cost": 100.84,
+    "bks": 100.97,
+    "gap_pct": -0.1288,
+    "iterations": 172,
+    "mip_restarts": 11,
+    "pr_calls": 84,
+    "runtime_s": 14.9954,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5536,
+        101.63
+      ],
+      [
+        0,
+        1.599,
+        101.2
+      ],
+      [
+        6,
+        1.8793,
+        101.17
+      ],
+      [
+        22,
+        2.4367,
+        100.91
+      ],
+      [
+        34,
+        2.7663,
+        100.88
+      ],
+      [
+        64,
+        5.4223,
+        100.87
+      ],
+      [
+        168,
+        14.8875,
+        100.84
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "GRASP",
+    "seed": 55,
+    "cost": 102.06,
+    "bks": 100.97,
+    "gap_pct": 1.0795,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0111,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.0338,
+        102.31
+      ],
+      [
+        5,
+        10.2162,
+        102.06
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf127",
+    "nodes": 110,
+    "arcs": 1100,
+    "relations": 111879,
+    "algorithm": "A-ILS-PR",
+    "seed": 55,
+    "cost": 100.89,
+    "bks": 100.97,
+    "gap_pct": -0.0792,
+    "iterations": 177,
+    "mip_restarts": 11,
+    "pr_calls": 95,
+    "runtime_s": 14.9962,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.637,
+        106.38
+      ],
+      [
+        0,
+        1.6775,
+        106.03
+      ],
+      [
+        0,
+        1.7201,
+        104.74
+      ],
+      [
+        2,
+        1.776,
+        104.56
+      ],
+      [
+        3,
+        1.8147,
+        104.31
+      ],
+      [
+        3,
+        1.8402,
+        104.25
+      ],
+      [
+        5,
+        1.8837,
+        104.24
+      ],
+      [
+        11,
+        2.1009,
+        103.86
+      ],
+      [
+        11,
+        2.1163,
+        103.82
+      ],
+      [
+        35,
+        4.3016,
+        102.37
+      ],
+      [
+        35,
+        4.3312,
+        101.58
+      ],
+      [
+        41,
+        4.4906,
+        101.41
+      ],
+      [
+        53,
+        4.8443,
+        101.28
+      ],
+      [
+        57,
+        4.951,
+        101.11
+      ],
+      [
+        88,
+        7.6016,
+        101.08
+      ],
+      [
+        89,
+        7.629,
+        101.02
+      ],
+      [
+        119,
+        10.2648,
+        100.89
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "GRASP",
+    "seed": 11,
+    "cost": 131.03,
+    "bks": 130.61,
+    "gap_pct": 0.3216,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.0086,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.2253,
+        138.93
+      ],
+      [
+        3,
+        6.5059,
+        131.03
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "A-ILS-PR",
+    "seed": 11,
+    "cost": 129.98,
+    "bks": 130.61,
+    "gap_pct": -0.4824,
+    "iterations": 95,
+    "mip_restarts": 7,
+    "pr_calls": 48,
+    "runtime_s": 15.0002,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.6091,
+        132.23
+      ],
+      [
+        0,
+        1.6859,
+        132.17
+      ],
+      [
+        0,
+        1.7864,
+        130.84
+      ],
+      [
+        1,
+        1.9305,
+        130.45
+      ],
+      [
+        1,
+        1.9754,
+        130.25
+      ],
+      [
+        3,
+        2.1402,
+        130.21
+      ],
+      [
+        6,
+        2.4555,
+        130.1
+      ],
+      [
+        6,
+        2.521,
+        130.08
+      ],
+      [
+        8,
+        2.6368,
+        130.03
+      ],
+      [
+        26,
+        4.4948,
+        130.01
+      ],
+      [
+        26,
+        4.5459,
+        129.98
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "GRASP",
+    "seed": 22,
+    "cost": 130.41,
+    "bks": 130.61,
+    "gap_pct": -0.1531,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.0001,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.2067,
+        136.2
+      ],
+      [
+        3,
+        6.4883,
+        132.03
+      ],
+      [
+        4,
+        8.6158,
+        131.09
+      ],
+      [
+        5,
+        10.8416,
+        130.41
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "A-ILS-PR",
+    "seed": 22,
+    "cost": 130.06,
+    "bks": 130.61,
+    "gap_pct": -0.4211,
+    "iterations": 100,
+    "mip_restarts": 7,
+    "pr_calls": 53,
+    "runtime_s": 14.9966,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.6025,
+        133.26
+      ],
+      [
+        0,
+        1.8631,
+        131.78
+      ],
+      [
+        1,
+        1.9113,
+        130.9
+      ],
+      [
+        12,
+        2.7271,
+        130.68
+      ],
+      [
+        13,
+        2.804,
+        130.46
+      ],
+      [
+        14,
+        2.8971,
+        130.38
+      ],
+      [
+        14,
+        2.9459,
+        130.26
+      ],
+      [
+        25,
+        3.8492,
+        130.18
+      ],
+      [
+        32,
+        4.5439,
+        130.13
+      ],
+      [
+        35,
+        4.8147,
+        130.06
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "GRASP",
+    "seed": 33,
+    "cost": 136.1,
+    "bks": 130.61,
+    "gap_pct": 4.2034,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.0002,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.1554,
+        137.13
+      ],
+      [
+        2,
+        4.3628,
+        136.25
+      ],
+      [
+        4,
+        8.7083,
+        136.1
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "A-ILS-PR",
+    "seed": 33,
+    "cost": 130.12,
+    "bks": 130.61,
+    "gap_pct": -0.3752,
+    "iterations": 72,
+    "mip_restarts": 6,
+    "pr_calls": 40,
+    "runtime_s": 15.0002,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.6019,
+        131.96
+      ],
+      [
+        0,
+        1.7161,
+        131.64
+      ],
+      [
+        0,
+        1.8363,
+        131.18
+      ],
+      [
+        4,
+        2.3924,
+        131.15
+      ],
+      [
+        8,
+        2.7985,
+        131.13
+      ],
+      [
+        9,
+        2.924,
+        131.05
+      ],
+      [
+        11,
+        3.1436,
+        130.86
+      ],
+      [
+        11,
+        3.2252,
+        130.82
+      ],
+      [
+        12,
+        3.2892,
+        130.64
+      ],
+      [
+        12,
+        3.3731,
+        130.5
+      ],
+      [
+        13,
+        3.4364,
+        130.41
+      ],
+      [
+        18,
+        4.0733,
+        130.4
+      ],
+      [
+        18,
+        4.1903,
+        130.38
+      ],
+      [
+        21,
+        4.5557,
+        130.35
+      ],
+      [
+        25,
+        5.4079,
+        130.33
+      ],
+      [
+        31,
+        6.2093,
+        130.12
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "GRASP",
+    "seed": 44,
+    "cost": 131.29,
+    "bks": 130.61,
+    "gap_pct": 0.5206,
+    "iterations": 8,
+    "mip_restarts": 8,
+    "pr_calls": 0,
+    "runtime_s": 15.0055,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.1316,
+        133.81
+      ],
+      [
+        3,
+        6.4971,
+        131.31
+      ],
+      [
+        4,
+        8.5967,
+        131.29
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "A-ILS-PR",
+    "seed": 44,
+    "cost": 130.21,
+    "bks": 130.61,
+    "gap_pct": -0.3063,
+    "iterations": 86,
+    "mip_restarts": 7,
+    "pr_calls": 48,
+    "runtime_s": 15.0002,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.6295,
+        136.34
+      ],
+      [
+        0,
+        1.7751,
+        135.68
+      ],
+      [
+        1,
+        2.1386,
+        135.13
+      ],
+      [
+        1,
+        2.1853,
+        135.06
+      ],
+      [
+        2,
+        2.2282,
+        134.91
+      ],
+      [
+        5,
+        2.5032,
+        134.06
+      ],
+      [
+        6,
+        2.592,
+        133.93
+      ],
+      [
+        7,
+        2.6571,
+        133.76
+      ],
+      [
+        31,
+        6.062,
+        131.7
+      ],
+      [
+        32,
+        6.1904,
+        131.63
+      ],
+      [
+        33,
+        6.2719,
+        131.48
+      ],
+      [
+        34,
+        6.4557,
+        131.46
+      ],
+      [
+        35,
+        6.5102,
+        131.01
+      ],
+      [
+        35,
+        6.5815,
+        130.88
+      ],
+      [
+        39,
+        6.9528,
+        130.67
+      ],
+      [
+        44,
+        7.6157,
+        130.55
+      ],
+      [
+        44,
+        7.7132,
+        130.32
+      ],
+      [
+        46,
+        7.8504,
+        130.24
+      ],
+      [
+        62,
+        11.5327,
+        130.21
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "GRASP",
+    "seed": 55,
+    "cost": 131.75,
+    "bks": 130.61,
+    "gap_pct": 0.8728,
+    "iterations": 7,
+    "mip_restarts": 7,
+    "pr_calls": 0,
+    "runtime_s": 15.007,
+    "valid": true,
+    "history": [
+      [
+        1,
+        2.2837,
+        137.19
+      ],
+      [
+        3,
+        7.3879,
+        137.07
+      ],
+      [
+        4,
+        9.5736,
+        133.4
+      ],
+      [
+        5,
+        11.6979,
+        131.86
+      ],
+      [
+        6,
+        13.8115,
+        131.75
+      ]
+    ]
+  },
+  {
+    "dataset": "C2",
+    "instance": "grf134",
+    "nodes": 142,
+    "arcs": 1562,
+    "relations": 208020,
+    "algorithm": "A-ILS-PR",
+    "seed": 55,
+    "cost": 130.05,
+    "bks": 130.61,
+    "gap_pct": -0.4288,
+    "iterations": 79,
+    "mip_restarts": 6,
+    "pr_calls": 44,
+    "runtime_s": 15.0002,
+    "valid": true,
+    "history": [
+      [
+        0,
+        1.5973,
+        131.62
+      ],
+      [
+        0,
+        1.6747,
+        131.25
+      ],
+      [
+        3,
+        2.0395,
+        131.11
+      ],
+      [
+        7,
+        2.3633,
+        131.09
+      ],
+      [
+        7,
+        2.4341,
+        130.66
+      ],
+      [
+        10,
+        2.6677,
+        130.45
+      ],
+      [
+        19,
+        3.651,
+        130.35
+      ],
+      [
+        19,
+        3.7305,
+        130.27
+      ],
+      [
+        23,
+        4.1235,
+        130.17
+      ],
+      [
+        27,
+        4.8215,
+        130.15
+      ],
+      [
+        45,
+        8.826,
+        130.1
+      ],
+      [
+        65,
+        13.4022,
+        130.05
+      ]
+    ]
+  }
+]

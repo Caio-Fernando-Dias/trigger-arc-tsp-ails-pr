@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" style="background:#ffffff; font-family: sans-serif;">
+  <text x="520.0" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">Comparação Pareada em C1 (21 Instâncias Reais MESS 2024)</text>
+  <text x="520.0" y="44" text-anchor="middle" font-size="11" fill="#64748b">Orçamento igual de 15 s por instância (menor gap é melhor)</text>
+<line x1="68" y1="345.0" x2="1012" y2="345.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="349.0" text-anchor="end" font-size="10" fill="#475569">-3%</text>
+<line x1="68" y1="317.1" x2="1012" y2="317.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="321.1" text-anchor="end" font-size="10" fill="#475569">-2%</text>
+<line x1="68" y1="289.2" x2="1012" y2="289.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="293.2" text-anchor="end" font-size="10" fill="#475569">-1%</text>
+<line x1="68" y1="261.3" x2="1012" y2="261.3" stroke="#0f172a" stroke-width="1.4"/>
+<text x="60" y="265.3" text-anchor="end" font-size="10" fill="#475569">+0%</text>
+<line x1="68" y1="233.4" x2="1012" y2="233.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="237.4" text-anchor="end" font-size="10" fill="#475569">+1%</text>
+<line x1="68" y1="205.5" x2="1012" y2="205.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="209.5" text-anchor="end" font-size="10" fill="#475569">+2%</text>
+<line x1="68" y1="177.6" x2="1012" y2="177.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="181.6" text-anchor="end" font-size="10" fill="#475569">+3%</text>
+<line x1="68" y1="149.7" x2="1012" y2="149.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="153.7" text-anchor="end" font-size="10" fill="#475569">+4%</text>
+<line x1="68" y1="121.8" x2="1012" y2="121.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="125.8" text-anchor="end" font-size="10" fill="#475569">+5%</text>
+<line x1="68" y1="93.9" x2="1012" y2="93.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="97.9" text-anchor="end" font-size="10" fill="#475569">+6%</text>
+<line x1="68" y1="66.0" x2="1012" y2="66.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="70.0" text-anchor="end" font-size="10" fill="#475569">+7%</text>
+<text x="90.5" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 90.5, 359)">g1</text>
+<rect x="75.5" y="248.9" width="14.0" height="12.4" fill="#64748b" rx="1.5"><title>grf1: +0.45%</title></rect>
+<rect x="91.5" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf1: +0.00%</title></rect>
+<text x="135.4" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 135.4, 359)">g2</text>
+<rect x="120.4" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf2: +0.00%</title></rect>
+<rect x="136.4" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf2: +0.00%</title></rect>
+<text x="180.4" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 180.4, 359)">g3</text>
+<rect x="165.4" y="183.0" width="14.0" height="78.3" fill="#64748b" rx="1.5"><title>grf3: +2.81%</title></rect>
+<rect x="181.4" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf3: -0.00%</title></rect>
+<text x="225.3" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 225.3, 359)">g4</text>
+<rect x="210.3" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf4: +0.00%</title></rect>
+<rect x="226.3" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf4: +0.00%</title></rect>
+<text x="270.3" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 270.3, 359)">g5</text>
+<rect x="255.3" y="259.1" width="14.0" height="2.2" fill="#64748b" rx="1.5"><title>grf5: +0.08%</title></rect>
+<rect x="271.3" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf5: -0.00%</title></rect>
+<text x="315.2" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 315.2, 359)">g6</text>
+<rect x="300.2" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf6: -0.00%</title></rect>
+<rect x="316.2" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf6: -0.00%</title></rect>
+<text x="360.2" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 360.2, 359)">g7</text>
+<rect x="345.2" y="213.0" width="14.0" height="48.3" fill="#64748b" rx="1.5"><title>grf7: +1.73%</title></rect>
+<rect x="361.2" y="261.3" width="14.0" height="68.8" fill="#2563eb" rx="1.5"><title>grf7: -2.47%</title></rect>
+<text x="405.1" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 405.1, 359)">g8</text>
+<rect x="390.1" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf8: +0.00%</title></rect>
+<rect x="406.1" y="256.0" width="14.0" height="5.3" fill="#2563eb" rx="1.5"><title>grf8: +0.19%</title></rect>
+<text x="450.1" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 450.1, 359)">g9</text>
+<rect x="435.1" y="215.0" width="14.0" height="46.3" fill="#64748b" rx="1.5"><title>grf9: +1.66%</title></rect>
+<rect x="451.1" y="261.3" width="14.0" height="57.4" fill="#2563eb" rx="1.5"><title>grf9: -2.06%</title></rect>
+<text x="495.0" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 495.0, 359)">g10</text>
+<rect x="480.0" y="178.4" width="14.0" height="82.9" fill="#64748b" rx="1.5"><title>grf10: +2.97%</title></rect>
+<rect x="496.0" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf10: -0.00%</title></rect>
+<text x="540.0" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 540.0, 359)">g11</text>
+<rect x="525.0" y="253.5" width="14.0" height="7.8" fill="#64748b" rx="1.5"><title>grf11: +0.28%</title></rect>
+<rect x="541.0" y="251.6" width="14.0" height="9.7" fill="#2563eb" rx="1.5"><title>grf11: +0.35%</title></rect>
+<text x="585.0" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 585.0, 359)">g12</text>
+<rect x="570.0" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf12: +0.00%</title></rect>
+<rect x="586.0" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf12: +0.00%</title></rect>
+<text x="629.9" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 629.9, 359)">g13</text>
+<rect x="614.9" y="233.5" width="14.0" height="27.8" fill="#64748b" rx="1.5"><title>grf13: +0.99%</title></rect>
+<rect x="630.9" y="225.4" width="14.0" height="35.9" fill="#2563eb" rx="1.5"><title>grf13: +1.29%</title></rect>
+<text x="674.9" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 674.9, 359)">g14</text>
+<rect x="659.9" y="120.9" width="14.0" height="140.4" fill="#64748b" rx="1.5"><title>grf14: +5.03%</title></rect>
+<rect x="675.9" y="138.6" width="14.0" height="122.7" fill="#2563eb" rx="1.5"><title>grf14: +4.40%</title></rect>
+<text x="719.8" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 719.8, 359)">g15</text>
+<rect x="704.8" y="210.6" width="14.0" height="50.7" fill="#64748b" rx="1.5"><title>grf15: +1.82%</title></rect>
+<rect x="720.8" y="261.3" width="14.0" height="24.7" fill="#2563eb" rx="1.5"><title>grf15: -0.88%</title></rect>
+<text x="764.8" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 764.8, 359)">g16</text>
+<rect x="749.8" y="144.2" width="14.0" height="117.1" fill="#64748b" rx="1.5"><title>grf16: +4.20%</title></rect>
+<rect x="765.8" y="207.0" width="14.0" height="54.3" fill="#2563eb" rx="1.5"><title>grf16: +1.95%</title></rect>
+<text x="809.7" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 809.7, 359)">g17</text>
+<rect x="794.7" y="187.2" width="14.0" height="74.1" fill="#64748b" rx="1.5"><title>grf17: +2.66%</title></rect>
+<rect x="810.7" y="216.6" width="14.0" height="44.7" fill="#2563eb" rx="1.5"><title>grf17: +1.60%</title></rect>
+<text x="854.7" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 854.7, 359)">g18</text>
+<rect x="839.7" y="152.4" width="14.0" height="108.9" fill="#64748b" rx="1.5"><title>grf18: +3.90%</title></rect>
+<rect x="855.7" y="83.9" width="14.0" height="177.4" fill="#2563eb" rx="1.5"><title>grf18: +6.36%</title></rect>
+<text x="899.6" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 899.6, 359)">g19</text>
+<rect x="884.6" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf19: +0.00%</title></rect>
+<rect x="900.6" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf19: +0.00%</title></rect>
+<text x="944.6" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 944.6, 359)">g20</text>
+<rect x="929.6" y="261.3" width="14.0" height="1.5" fill="#64748b" rx="1.5"><title>grf20: +0.00%</title></rect>
+<rect x="945.6" y="261.3" width="14.0" height="1.5" fill="#2563eb" rx="1.5"><title>grf20: +0.00%</title></rect>
+<text x="989.5" y="359" text-anchor="end" font-size="9.5" fill="#1e293b" transform="rotate(-40, 989.5, 359)">g21</text>
+<rect x="974.5" y="124.7" width="14.0" height="136.6" fill="#64748b" rx="1.5"><title>grf21: +4.90%</title></rect>
+<rect x="990.5" y="125.6" width="14.0" height="135.7" fill="#2563eb" rx="1.5"><title>grf21: +4.86%</title></rect>
+<line x1="68" y1="66" x2="68" y2="345" stroke="#475569" stroke-width="1.3"/>
+<text x="18" y="205.5" text-anchor="middle" font-size="12" fill="#334155" transform="rotate(-90, 18, 205.5)">Gap (%) vs. BKS (menor é melhor)</text>
+<rect x="68" y="418" width="12" height="12" fill="#64748b" rx="2"/><text x="86" y="428" font-size="12" fill="#1e293b">GRASP (Etapa 2 — Literatura)</text>
+<rect x="308" y="418" width="12" height="12" fill="#2563eb" rx="2"/><text x="326" y="428" font-size="12" fill="#1e293b">A-ILS-PR (Etapa 3 — Heurística Própria)</text>
+</svg>

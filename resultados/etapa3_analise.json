@@ -1,0 +1,2089 @@
+{
+  "n_paired_instances": 67,
+  "datasets_summary": {
+    "ALL": {
+      "grasp_gap_stats": {
+        "n": 67,
+        "mean": 1.0833,
+        "std": 1.7768,
+        "median": 0.4629,
+        "q1": 0.0886,
+        "q3": 0.9709,
+        "iqr": 0.8823,
+        "min": -3.8787,
+        "max": 7.083
+      },
+      "ails_gap_stats": {
+        "n": 67,
+        "mean": -0.1934,
+        "std": 2.0206,
+        "median": 0.0,
+        "q1": -0.3135,
+        "q3": 0.0,
+        "iqr": 0.3135,
+        "min": -9.9893,
+        "max": 6.3573
+      },
+      "wilcoxon_cost": {
+        "n": 67,
+        "n_nonzero": 53,
+        "wins_ails": 48,
+        "ties": 14,
+        "wins_grasp": 5,
+        "W_plus_grasp": 90.0,
+        "W_minus_ails": 1341.0,
+        "W": 90.0,
+        "p_value": 3.0698738826555944e-08
+      },
+      "wilcoxon_gap": {
+        "n": 67,
+        "n_nonzero": 53,
+        "wins_ails": 48,
+        "ties": 14,
+        "wins_grasp": 5,
+        "W_plus_grasp": 64.0,
+        "W_minus_ails": 1367.0,
+        "W": 64.0,
+        "p_value": 8.041975037003568e-09
+      },
+      "beats_or_ties_bks_grasp": 16,
+      "beats_or_ties_bks_ails": 55,
+      "strictly_beats_bks_ails": 33
+    },
+    "C1": {
+      "grasp_gap_stats": {
+        "n": 21,
+        "mean": 1.5939,
+        "std": 1.7735,
+        "median": 0.9948,
+        "q1": 0.0,
+        "q3": 2.8063,
+        "iqr": 2.8063,
+        "min": 0.0,
+        "max": 5.0334
+      },
+      "ails_gap_stats": {
+        "n": 21,
+        "mean": 0.742,
+        "std": 2.1345,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 1.2854,
+        "iqr": 1.2854,
+        "min": -2.4665,
+        "max": 6.3573
+      },
+      "wilcoxon_cost": {
+        "n": 21,
+        "n_nonzero": 15,
+        "wins_ails": 11,
+        "ties": 6,
+        "wins_grasp": 4,
+        "W_plus_grasp": 24.0,
+        "W_minus_ails": 96.0,
+        "W": 24.0,
+        "p_value": 0.041259765625
+      },
+      "wilcoxon_gap": {
+        "n": 21,
+        "n_nonzero": 15,
+        "wins_ails": 11,
+        "ties": 6,
+        "wins_grasp": 4,
+        "W_plus_grasp": 21.0,
+        "W_minus_ails": 99.0,
+        "W": 21.0,
+        "p_value": 0.02557373046875
+      },
+      "beats_or_ties_bks_grasp": 7,
+      "beats_or_ties_bks_ails": 13,
+      "strictly_beats_bks_ails": 3
+    },
+    "C2": {
+      "grasp_gap_stats": {
+        "n": 34,
+        "mean": 0.5015,
+        "std": 0.2456,
+        "median": 0.4678,
+        "q1": 0.3959,
+        "q3": 0.595,
+        "iqr": 0.1992,
+        "min": 0.0,
+        "max": 0.9811
+      },
+      "ails_gap_stats": {
+        "n": 34,
+        "mean": -0.2101,
+        "std": 0.2131,
+        "median": -0.1821,
+        "q1": -0.4099,
+        "q3": -0.096,
+        "iqr": 0.3139,
+        "min": -0.5984,
+        "max": 0.2335
+      },
+      "wilcoxon_cost": {
+        "n": 34,
+        "n_nonzero": 32,
+        "wins_ails": 31,
+        "ties": 2,
+        "wins_grasp": 1,
+        "W_plus_grasp": 1.0,
+        "W_minus_ails": 527.0,
+        "W": 1.0,
+        "p_value": 9.313225746154785e-10
+      },
+      "wilcoxon_gap": {
+        "n": 34,
+        "n_nonzero": 32,
+        "wins_ails": 31,
+        "ties": 2,
+        "wins_grasp": 1,
+        "W_plus_grasp": 2.0,
+        "W_minus_ails": 526.0,
+        "W": 2.0,
+        "p_value": 1.3969838619232178e-09
+      },
+      "beats_or_ties_bks_grasp": 2,
+      "beats_or_ties_bks_ails": 30,
+      "strictly_beats_bks_ails": 27
+    },
+    "RG": {
+      "grasp_gap_stats": {
+        "n": 12,
+        "mean": 1.8385,
+        "std": 3.2979,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 4.2435,
+        "iqr": 4.2435,
+        "min": -3.8787,
+        "max": 7.083
+      },
+      "ails_gap_stats": {
+        "n": 12,
+        "mean": -1.7834,
+        "std": 3.4128,
+        "median": 0.0,
+        "q1": -1.2179,
+        "q3": 0.0,
+        "iqr": 1.2179,
+        "min": -9.9893,
+        "max": 0.0
+      },
+      "wilcoxon_cost": {
+        "n": 12,
+        "n_nonzero": 6,
+        "wins_ails": 6,
+        "ties": 6,
+        "wins_grasp": 0,
+        "W_plus_grasp": 0.0,
+        "W_minus_ails": 21.0,
+        "W": 0.0,
+        "p_value": 0.03125
+      },
+      "wilcoxon_gap": {
+        "n": 12,
+        "n_nonzero": 6,
+        "wins_ails": 6,
+        "ties": 6,
+        "wins_grasp": 0,
+        "W_plus_grasp": 0.0,
+        "W_minus_ails": 21.0,
+        "W": 0.0,
+        "p_value": 0.03125
+      },
+      "beats_or_ties_bks_grasp": 7,
+      "beats_or_ties_bks_ails": 12,
+      "strictly_beats_bks_ails": 3
+    }
+  },
+  "paired_instances": [
+    {
+      "dataset": "C1",
+      "instance": "grf1",
+      "nodes": 20,
+      "arcs": 300,
+      "relations": 5651,
+      "bks": 101.13,
+      "grasp_cost": 101.58,
+      "grasp_gap": 0.445,
+      "grasp_iters": 326,
+      "ails_cost": 101.13,
+      "ails_gap": 0.0,
+      "ails_iters": 7783,
+      "ails_mip": 145,
+      "ails_pr": 3858,
+      "diff_cost": -0.45,
+      "diff_gap_pp": -0.445
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf2",
+      "nodes": 20,
+      "arcs": 300,
+      "relations": 5708,
+      "bks": 44.53,
+      "grasp_cost": 44.53,
+      "grasp_gap": 0.0,
+      "grasp_iters": 176,
+      "ails_cost": 44.53,
+      "ails_gap": 0.0,
+      "ails_iters": 6450,
+      "ails_mip": 113,
+      "ails_pr": 3181,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf3",
+      "nodes": 20,
+      "arcs": 300,
+      "relations": 55306,
+      "bks": 98.35,
+      "grasp_cost": 101.11,
+      "grasp_gap": 2.8063,
+      "grasp_iters": 336,
+      "ails_cost": 98.35,
+      "ails_gap": -0.0,
+      "ails_iters": 12833,
+      "ails_mip": 221,
+      "ails_pr": 6334,
+      "diff_cost": -2.76,
+      "diff_gap_pp": -2.8063
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf4",
+      "nodes": 20,
+      "arcs": 300,
+      "relations": 58208,
+      "bks": 38.59,
+      "grasp_cost": 38.59,
+      "grasp_gap": 0.0,
+      "grasp_iters": 233,
+      "ails_cost": 38.59,
+      "ails_gap": 0.0,
+      "ails_iters": 7462,
+      "ails_mip": 117,
+      "ails_pr": 3674,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf5",
+      "nodes": 20,
+      "arcs": 200,
+      "relations": 1880,
+      "bks": 113.17,
+      "grasp_cost": 113.26,
+      "grasp_gap": 0.0795,
+      "grasp_iters": 503,
+      "ails_cost": 113.17,
+      "ails_gap": -0.0,
+      "ails_iters": 20043,
+      "ails_mip": 360,
+      "ails_pr": 9911,
+      "diff_cost": -0.09,
+      "diff_gap_pp": -0.0795
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf6",
+      "nodes": 20,
+      "arcs": 200,
+      "relations": 1732,
+      "bks": 49.93,
+      "grasp_cost": 49.93,
+      "grasp_gap": -0.0,
+      "grasp_iters": 415,
+      "ails_cost": 49.93,
+      "ails_gap": -0.0,
+      "ails_iters": 16758,
+      "ails_mip": 295,
+      "ails_pr": 8278,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf7",
+      "nodes": 40,
+      "arcs": 1200,
+      "relations": 47777,
+      "bks": 197.04,
+      "grasp_cost": 200.45,
+      "grasp_gap": 1.7306,
+      "grasp_iters": 71,
+      "ails_cost": 192.18,
+      "ails_gap": -2.4665,
+      "ails_iters": 693,
+      "ails_mip": 27,
+      "ails_pr": 346,
+      "diff_cost": -8.27,
+      "diff_gap_pp": -4.1971
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf8",
+      "nodes": 40,
+      "arcs": 1200,
+      "relations": 47281,
+      "bks": 52.88,
+      "grasp_cost": 52.88,
+      "grasp_gap": 0.0,
+      "grasp_iters": 8,
+      "ails_cost": 52.98,
+      "ails_gap": 0.1891,
+      "ails_iters": 206,
+      "ails_mip": 8,
+      "ails_pr": 103,
+      "diff_cost": 0.1,
+      "diff_gap_pp": 0.1891
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf9",
+      "nodes": 40,
+      "arcs": 1200,
+      "relations": 909054,
+      "bks": 193.43,
+      "grasp_cost": 196.64,
+      "grasp_gap": 1.6595,
+      "grasp_iters": 63,
+      "ails_cost": 189.45,
+      "ails_gap": -2.0576,
+      "ails_iters": 1221,
+      "ails_mip": 44,
+      "ails_pr": 606,
+      "diff_cost": -7.19,
+      "diff_gap_pp": -3.7171
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf10",
+      "nodes": 40,
+      "arcs": 1200,
+      "relations": 881876,
+      "bks": 55.88,
+      "grasp_cost": 57.54,
+      "grasp_gap": 2.9707,
+      "grasp_iters": 10,
+      "ails_cost": 55.88,
+      "ails_gap": -0.0,
+      "ails_iters": 341,
+      "ails_mip": 10,
+      "ails_pr": 164,
+      "diff_cost": -1.66,
+      "diff_gap_pp": -2.9707
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf11",
+      "nodes": 40,
+      "arcs": 800,
+      "relations": 15490,
+      "bks": 207.65,
+      "grasp_cost": 208.23,
+      "grasp_gap": 0.2793,
+      "grasp_iters": 92,
+      "ails_cost": 208.37,
+      "ails_gap": 0.3467,
+      "ails_iters": 1725,
+      "ails_mip": 61,
+      "ails_pr": 854,
+      "diff_cost": 0.14,
+      "diff_gap_pp": 0.0674
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf12",
+      "nodes": 40,
+      "arcs": 800,
+      "relations": 15650,
+      "bks": 62.36,
+      "grasp_cost": 62.36,
+      "grasp_gap": 0.0,
+      "grasp_iters": 31,
+      "ails_cost": 62.36,
+      "ails_gap": 0.0,
+      "ails_iters": 698,
+      "ails_mip": 18,
+      "ails_pr": 341,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf13",
+      "nodes": 60,
+      "arcs": 2700,
+      "relations": 162514,
+      "bks": 292.51,
+      "grasp_cost": 295.42,
+      "grasp_gap": 0.9948,
+      "grasp_iters": 27,
+      "ails_cost": 296.27,
+      "ails_gap": 1.2854,
+      "ails_iters": 105,
+      "ails_mip": 7,
+      "ails_pr": 51,
+      "diff_cost": 0.85,
+      "diff_gap_pp": 0.2906
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf14",
+      "nodes": 60,
+      "arcs": 2700,
+      "relations": 160095,
+      "bks": 61.39,
+      "grasp_cost": 64.48,
+      "grasp_gap": 5.0334,
+      "grasp_iters": 8,
+      "ails_cost": 64.09,
+      "ails_gap": 4.3981,
+      "ails_iters": 41,
+      "ails_mip": 6,
+      "ails_pr": 20,
+      "diff_cost": -0.39,
+      "diff_gap_pp": -0.6353
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf15",
+      "nodes": 60,
+      "arcs": 2700,
+      "relations": 4527944,
+      "bks": 286.13,
+      "grasp_cost": 291.33,
+      "grasp_gap": 1.8174,
+      "grasp_iters": 22,
+      "ails_cost": 283.6,
+      "ails_gap": -0.8842,
+      "ails_iters": 273,
+      "ails_mip": 14,
+      "ails_pr": 133,
+      "diff_cost": -7.73,
+      "diff_gap_pp": -2.7016
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf16",
+      "nodes": 60,
+      "arcs": 2700,
+      "relations": 4478927,
+      "bks": 68.85,
+      "grasp_cost": 71.74,
+      "grasp_gap": 4.1975,
+      "grasp_iters": 8,
+      "ails_cost": 70.19,
+      "ails_gap": 1.9463,
+      "ails_iters": 169,
+      "ails_mip": 7,
+      "ails_pr": 84,
+      "diff_cost": -1.55,
+      "diff_gap_pp": -2.2512
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf17",
+      "nodes": 60,
+      "arcs": 1800,
+      "relations": 53313,
+      "bks": 298.79,
+      "grasp_cost": 306.73,
+      "grasp_gap": 2.6574,
+      "grasp_iters": 41,
+      "ails_cost": 303.58,
+      "ails_gap": 1.6031,
+      "ails_iters": 277,
+      "ails_mip": 17,
+      "ails_pr": 137,
+      "diff_cost": -3.15,
+      "diff_gap_pp": -1.0543
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf18",
+      "nodes": 60,
+      "arcs": 1800,
+      "relations": 53472,
+      "bks": 78.65,
+      "grasp_cost": 81.72,
+      "grasp_gap": 3.9034,
+      "grasp_iters": 8,
+      "ails_cost": 83.65,
+      "ails_gap": 6.3573,
+      "ails_iters": 131,
+      "ails_mip": 8,
+      "ails_pr": 64,
+      "diff_cost": 1.93,
+      "diff_gap_pp": 2.4539
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf19",
+      "nodes": 20,
+      "arcs": 300,
+      "relations": 5708,
+      "bks": 44.53,
+      "grasp_cost": 44.53,
+      "grasp_gap": 0.0,
+      "grasp_iters": 183,
+      "ails_cost": 44.53,
+      "ails_gap": 0.0,
+      "ails_iters": 5633,
+      "ails_mip": 95,
+      "ails_pr": 2771,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf20",
+      "nodes": 40,
+      "arcs": 1200,
+      "relations": 47281,
+      "bks": 52.88,
+      "grasp_cost": 52.88,
+      "grasp_gap": 0.0,
+      "grasp_iters": 8,
+      "ails_cost": 52.88,
+      "ails_gap": 0.0,
+      "ails_iters": 222,
+      "ails_mip": 8,
+      "ails_pr": 110,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C1",
+      "instance": "grf21",
+      "nodes": 60,
+      "arcs": 2700,
+      "relations": 160095,
+      "bks": 61.47,
+      "grasp_cost": 64.48,
+      "grasp_gap": 4.8967,
+      "grasp_iters": 8,
+      "ails_cost": 64.46,
+      "ails_gap": 4.8642,
+      "ails_iters": 39,
+      "ails_mip": 6,
+      "ails_pr": 20,
+      "diff_cost": -0.02,
+      "diff_gap_pp": -0.0325
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf101",
+      "nodes": 18,
+      "arcs": 90,
+      "relations": 1144,
+      "bks": 16.96,
+      "grasp_cost": 16.96,
+      "grasp_gap": 0.0,
+      "grasp_iters": 617,
+      "ails_cost": 16.97,
+      "ails_gap": 0.059,
+      "ails_iters": 33425,
+      "ails_mip": 560,
+      "ails_pr": 16433,
+      "diff_cost": 0.01,
+      "diff_gap_pp": 0.059
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf102",
+      "nodes": 22,
+      "arcs": 132,
+      "relations": 2135,
+      "bks": 20.49,
+      "grasp_cost": 20.51,
+      "grasp_gap": 0.0976,
+      "grasp_iters": 375,
+      "ails_cost": 20.51,
+      "ails_gap": 0.0976,
+      "ails_iters": 19840,
+      "ails_mip": 385,
+      "ails_pr": 9750,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf103",
+      "nodes": 22,
+      "arcs": 110,
+      "relations": 1824,
+      "bks": 20.54,
+      "grasp_cost": 20.54,
+      "grasp_gap": 0.0,
+      "grasp_iters": 415,
+      "ails_cost": 20.54,
+      "ails_gap": 0.0,
+      "ails_iters": 22193,
+      "ails_mip": 413,
+      "ails_pr": 10880,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf104",
+      "nodes": 27,
+      "arcs": 162,
+      "relations": 3410,
+      "bks": 25.14,
+      "grasp_cost": 25.21,
+      "grasp_gap": 0.2784,
+      "grasp_iters": 181,
+      "ails_cost": 25.14,
+      "ails_gap": -0.0,
+      "ails_iters": 11747,
+      "ails_mip": 261,
+      "ails_pr": 5767,
+      "diff_cost": -0.07,
+      "diff_gap_pp": -0.2784
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf105",
+      "nodes": 26,
+      "arcs": 130,
+      "relations": 2664,
+      "bks": 24.26,
+      "grasp_cost": 24.38,
+      "grasp_gap": 0.4946,
+      "grasp_iters": 273,
+      "ails_cost": 24.26,
+      "ails_gap": -0.0,
+      "ails_iters": 18635,
+      "ails_mip": 385,
+      "ails_pr": 9110,
+      "diff_cost": -0.12,
+      "diff_gap_pp": -0.4946
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf106",
+      "nodes": 32,
+      "arcs": 192,
+      "relations": 4985,
+      "bks": 29.62,
+      "grasp_cost": 29.76,
+      "grasp_gap": 0.4727,
+      "grasp_iters": 110,
+      "ails_cost": 29.57,
+      "ails_gap": -0.1688,
+      "ails_iters": 8603,
+      "ails_mip": 199,
+      "ails_pr": 4209,
+      "diff_cost": -0.19,
+      "diff_gap_pp": -0.6415
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf107",
+      "nodes": 37,
+      "arcs": 222,
+      "relations": 6860,
+      "bks": 34.26,
+      "grasp_cost": 34.41,
+      "grasp_gap": 0.4378,
+      "grasp_iters": 74,
+      "ails_cost": 34.22,
+      "ails_gap": -0.1168,
+      "ails_iters": 6375,
+      "ails_mip": 171,
+      "ails_pr": 3100,
+      "diff_cost": -0.19,
+      "diff_gap_pp": -0.5546
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf108",
+      "nodes": 37,
+      "arcs": 222,
+      "relations": 6860,
+      "bks": 34.2,
+      "grasp_cost": 34.4,
+      "grasp_gap": 0.5848,
+      "grasp_iters": 74,
+      "ails_cost": 34.27,
+      "ails_gap": 0.2047,
+      "ails_iters": 6743,
+      "ails_mip": 185,
+      "ails_pr": 3295,
+      "diff_cost": -0.13,
+      "diff_gap_pp": -0.3801
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf109",
+      "nodes": 37,
+      "arcs": 222,
+      "relations": 6860,
+      "bks": 34.26,
+      "grasp_cost": 34.36,
+      "grasp_gap": 0.2919,
+      "grasp_iters": 75,
+      "ails_cost": 34.34,
+      "ails_gap": 0.2335,
+      "ails_iters": 5268,
+      "ails_mip": 131,
+      "ails_pr": 2570,
+      "diff_cost": -0.02,
+      "diff_gap_pp": -0.0584
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf110",
+      "nodes": 37,
+      "arcs": 222,
+      "relations": 6860,
+      "bks": 34.31,
+      "grasp_cost": 34.42,
+      "grasp_gap": 0.3206,
+      "grasp_iters": 69,
+      "ails_cost": 34.27,
+      "ails_gap": -0.1166,
+      "ails_iters": 6242,
+      "ails_mip": 162,
+      "ails_pr": 3055,
+      "diff_cost": -0.15,
+      "diff_gap_pp": -0.4372
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf111",
+      "nodes": 42,
+      "arcs": 252,
+      "relations": 9035,
+      "bks": 38.8,
+      "grasp_cost": 38.97,
+      "grasp_gap": 0.4381,
+      "grasp_iters": 39,
+      "ails_cost": 38.77,
+      "ails_gap": -0.0773,
+      "ails_iters": 3331,
+      "ails_mip": 95,
+      "ails_pr": 1611,
+      "diff_cost": -0.2,
+      "diff_gap_pp": -0.5154
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf112",
+      "nodes": 50,
+      "arcs": 350,
+      "relations": 15168,
+      "bks": 46.16,
+      "grasp_cost": 46.43,
+      "grasp_gap": 0.5849,
+      "grasp_iters": 13,
+      "ails_cost": 46.09,
+      "ails_gap": -0.1516,
+      "ails_iters": 1479,
+      "ails_mip": 59,
+      "ails_pr": 720,
+      "diff_cost": -0.34,
+      "diff_gap_pp": -0.7365
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf113",
+      "nodes": 58,
+      "arcs": 464,
+      "relations": 23583,
+      "bks": 53.53,
+      "grasp_cost": 53.83,
+      "grasp_gap": 0.5604,
+      "grasp_iters": 9,
+      "ails_cost": 53.4,
+      "ails_gap": -0.2429,
+      "ails_iters": 584,
+      "ails_mip": 27,
+      "ails_pr": 285,
+      "diff_cost": -0.43,
+      "diff_gap_pp": -0.8033
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf114",
+      "nodes": 66,
+      "arcs": 594,
+      "relations": 34640,
+      "bks": 60.89,
+      "grasp_cost": 61.16,
+      "grasp_gap": 0.4434,
+      "grasp_iters": 8,
+      "ails_cost": 60.76,
+      "ails_gap": -0.2135,
+      "ails_iters": 391,
+      "ails_mip": 19,
+      "ails_pr": 193,
+      "diff_cost": -0.4,
+      "diff_gap_pp": -0.6569
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf115",
+      "nodes": 74,
+      "arcs": 740,
+      "relations": 48699,
+      "bks": 68.09,
+      "grasp_cost": 68.47,
+      "grasp_gap": 0.5581,
+      "grasp_iters": 8,
+      "ails_cost": 67.99,
+      "ails_gap": -0.1469,
+      "ails_iters": 271,
+      "ails_mip": 15,
+      "ails_pr": 136,
+      "diff_cost": -0.48,
+      "diff_gap_pp": -0.705
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf116",
+      "nodes": 82,
+      "arcs": 902,
+      "relations": 66120,
+      "bks": 75.42,
+      "grasp_cost": 75.55,
+      "grasp_gap": 0.1724,
+      "grasp_iters": 8,
+      "ails_cost": 75.32,
+      "ails_gap": -0.1326,
+      "ails_iters": 183,
+      "ails_mip": 11,
+      "ails_pr": 92,
+      "diff_cost": -0.23,
+      "diff_gap_pp": -0.305
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf117",
+      "nodes": 52,
+      "arcs": 312,
+      "relations": 14285,
+      "bks": 48.14,
+      "grasp_cost": 48.56,
+      "grasp_gap": 0.8725,
+      "grasp_iters": 15,
+      "ails_cost": 48.01,
+      "ails_gap": -0.27,
+      "ails_iters": 2515,
+      "ails_mip": 81,
+      "ails_pr": 1223,
+      "diff_cost": -0.55,
+      "diff_gap_pp": -1.1425
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf118",
+      "nodes": 62,
+      "arcs": 434,
+      "relations": 23988,
+      "bks": 57.16,
+      "grasp_cost": 57.36,
+      "grasp_gap": 0.3499,
+      "grasp_iters": 8,
+      "ails_cost": 57.06,
+      "ails_gap": -0.1749,
+      "ails_iters": 866,
+      "ails_mip": 24,
+      "ails_pr": 422,
+      "diff_cost": -0.3,
+      "diff_gap_pp": -0.5248
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf119",
+      "nodes": 72,
+      "arcs": 576,
+      "relations": 37303,
+      "bks": 66.5,
+      "grasp_cost": 67.11,
+      "grasp_gap": 0.9173,
+      "grasp_iters": 8,
+      "ails_cost": 66.12,
+      "ails_gap": -0.5714,
+      "ails_iters": 339,
+      "ails_mip": 19,
+      "ails_pr": 168,
+      "diff_cost": -0.99,
+      "diff_gap_pp": -1.4887
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf120",
+      "nodes": 82,
+      "arcs": 738,
+      "relations": 54800,
+      "bks": 75.61,
+      "grasp_cost": 75.96,
+      "grasp_gap": 0.4629,
+      "grasp_iters": 8,
+      "ails_cost": 75.34,
+      "ails_gap": -0.3571,
+      "ails_iters": 288,
+      "ails_mip": 15,
+      "ails_pr": 144,
+      "diff_cost": -0.62,
+      "diff_gap_pp": -0.82
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf121",
+      "nodes": 92,
+      "arcs": 920,
+      "relations": 77049,
+      "bks": 84.66,
+      "grasp_cost": 85.14,
+      "grasp_gap": 0.567,
+      "grasp_iters": 8,
+      "ails_cost": 84.32,
+      "ails_gap": -0.4016,
+      "ails_iters": 173,
+      "ails_mip": 11,
+      "ails_pr": 87,
+      "diff_cost": -0.82,
+      "diff_gap_pp": -0.9686
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf122",
+      "nodes": 102,
+      "arcs": 1122,
+      "relations": 104620,
+      "bks": 93.93,
+      "grasp_cost": 94.65,
+      "grasp_gap": 0.7665,
+      "grasp_iters": 8,
+      "ails_cost": 93.48,
+      "ails_gap": -0.4791,
+      "ails_iters": 122,
+      "ails_mip": 9,
+      "ails_pr": 61,
+      "diff_cost": -1.17,
+      "diff_gap_pp": -1.2456
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf123",
+      "nodes": 62,
+      "arcs": 372,
+      "relations": 20735,
+      "bks": 57.33,
+      "grasp_cost": 57.74,
+      "grasp_gap": 0.7152,
+      "grasp_iters": 9,
+      "ails_cost": 57.22,
+      "ails_gap": -0.1919,
+      "ails_iters": 930,
+      "ails_mip": 27,
+      "ails_pr": 444,
+      "diff_cost": -0.52,
+      "diff_gap_pp": -0.9071
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf124",
+      "nodes": 74,
+      "arcs": 518,
+      "relations": 34824,
+      "bks": 68.29,
+      "grasp_cost": 68.96,
+      "grasp_gap": 0.9811,
+      "grasp_iters": 8,
+      "ails_cost": 68.18,
+      "ails_gap": -0.1611,
+      "ails_iters": 454,
+      "ails_mip": 19,
+      "ails_pr": 222,
+      "diff_cost": -0.78,
+      "diff_gap_pp": -1.1422
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf125",
+      "nodes": 86,
+      "arcs": 688,
+      "relations": 54159,
+      "bks": 79.24,
+      "grasp_cost": 79.84,
+      "grasp_gap": 0.7572,
+      "grasp_iters": 8,
+      "ails_cost": 79.08,
+      "ails_gap": -0.2019,
+      "ails_iters": 297,
+      "ails_mip": 15,
+      "ails_pr": 147,
+      "diff_cost": -0.76,
+      "diff_gap_pp": -0.9591
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf126",
+      "nodes": 98,
+      "arcs": 882,
+      "relations": 79568,
+      "bks": 90.27,
+      "grasp_cost": 90.64,
+      "grasp_gap": 0.4099,
+      "grasp_iters": 8,
+      "ails_cost": 89.87,
+      "ails_gap": -0.4431,
+      "ails_iters": 180,
+      "ails_mip": 11,
+      "ails_pr": 95,
+      "diff_cost": -0.77,
+      "diff_gap_pp": -0.853
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf127",
+      "nodes": 110,
+      "arcs": 1100,
+      "relations": 111879,
+      "bks": 100.97,
+      "grasp_cost": 101.94,
+      "grasp_gap": 0.9607,
+      "grasp_iters": 8,
+      "ails_cost": 100.88,
+      "ails_gap": -0.0891,
+      "ails_iters": 95,
+      "ails_mip": 7,
+      "ails_pr": 51,
+      "diff_cost": -1.06,
+      "diff_gap_pp": -1.0498
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf128",
+      "nodes": 122,
+      "arcs": 1342,
+      "relations": 151920,
+      "bks": 112.19,
+      "grasp_cost": 113.01,
+      "grasp_gap": 0.7309,
+      "grasp_iters": 7,
+      "ails_cost": 111.67,
+      "ails_gap": -0.4635,
+      "ails_iters": 99,
+      "ails_mip": 6,
+      "ails_pr": 54,
+      "diff_cost": -1.34,
+      "diff_gap_pp": -1.1944
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf129",
+      "nodes": 72,
+      "arcs": 432,
+      "relations": 28385,
+      "bks": 66.85,
+      "grasp_cost": 67.25,
+      "grasp_gap": 0.5984,
+      "grasp_iters": 8,
+      "ails_cost": 66.45,
+      "ails_gap": -0.5984,
+      "ails_iters": 817,
+      "ails_mip": 23,
+      "ails_pr": 391,
+      "diff_cost": -0.8,
+      "diff_gap_pp": -1.1968
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf130",
+      "nodes": 86,
+      "arcs": 602,
+      "relations": 47676,
+      "bks": 79.25,
+      "grasp_cost": 79.56,
+      "grasp_gap": 0.3912,
+      "grasp_iters": 8,
+      "ails_cost": 79.1,
+      "ails_gap": -0.1893,
+      "ails_iters": 347,
+      "ails_mip": 17,
+      "ails_pr": 169,
+      "diff_cost": -0.46,
+      "diff_gap_pp": -0.5805
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf131",
+      "nodes": 100,
+      "arcs": 800,
+      "relations": 74151,
+      "bks": 92.11,
+      "grasp_cost": 92.52,
+      "grasp_gap": 0.4451,
+      "grasp_iters": 8,
+      "ails_cost": 91.73,
+      "ails_gap": -0.4126,
+      "ails_iters": 199,
+      "ails_mip": 13,
+      "ails_pr": 101,
+      "diff_cost": -0.79,
+      "diff_gap_pp": -0.8577
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf132",
+      "nodes": 114,
+      "arcs": 1026,
+      "relations": 108944,
+      "bks": 104.96,
+      "grasp_cost": 105.4,
+      "grasp_gap": 0.4192,
+      "grasp_iters": 8,
+      "ails_cost": 104.52,
+      "ails_gap": -0.4192,
+      "ails_iters": 157,
+      "ails_mip": 10,
+      "ails_pr": 79,
+      "diff_cost": -0.88,
+      "diff_gap_pp": -0.8384
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf133",
+      "nodes": 128,
+      "arcs": 1280,
+      "relations": 153189,
+      "bks": 117.77,
+      "grasp_cost": 118.38,
+      "grasp_gap": 0.518,
+      "grasp_iters": 8,
+      "ails_cost": 117.17,
+      "ails_gap": -0.5095,
+      "ails_iters": 82,
+      "ails_mip": 7,
+      "ails_pr": 42,
+      "diff_cost": -1.21,
+      "diff_gap_pp": -1.0275
+    },
+    {
+      "dataset": "C2",
+      "instance": "grf134",
+      "nodes": 142,
+      "arcs": 1562,
+      "relations": 208020,
+      "bks": 130.61,
+      "grasp_cost": 131.2,
+      "grasp_gap": 0.4517,
+      "grasp_iters": 7,
+      "ails_cost": 130.04,
+      "ails_gap": -0.4364,
+      "ails_iters": 51,
+      "ails_mip": 5,
+      "ails_pr": 29,
+      "diff_cost": -1.16,
+      "diff_gap_pp": -0.8881
+    },
+    {
+      "dataset": "RG",
+      "instance": "balanced_n_10_r_100_0",
+      "nodes": 10,
+      "arcs": 90,
+      "relations": 100,
+      "bks": 14433.72,
+      "grasp_cost": 14433.72,
+      "grasp_gap": 0.0,
+      "grasp_iters": 568,
+      "ails_cost": 14433.72,
+      "ails_gap": 0.0,
+      "ails_iters": 18758,
+      "ails_mip": 352,
+      "ails_pr": 9280,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "RG",
+      "instance": "balanced_n_15_r_225_0",
+      "nodes": 15,
+      "arcs": 210,
+      "relations": 225,
+      "bks": 14544.38,
+      "grasp_cost": 15143.5,
+      "grasp_gap": 4.1193,
+      "grasp_iters": 154,
+      "ails_cost": 14544.38,
+      "ails_gap": 0.0,
+      "ails_iters": 6434,
+      "ails_mip": 117,
+      "ails_pr": 3183,
+      "diff_cost": -599.12,
+      "diff_gap_pp": -4.1193
+    },
+    {
+      "dataset": "RG",
+      "instance": "balanced_n_20_r_400_0",
+      "nodes": 20,
+      "arcs": 380,
+      "relations": 400,
+      "bks": 16249.43,
+      "grasp_cost": 16999.53,
+      "grasp_gap": 4.6162,
+      "grasp_iters": 25,
+      "ails_cost": 16249.43,
+      "ails_gap": 0.0,
+      "ails_iters": 1037,
+      "ails_mip": 17,
+      "ails_pr": 512,
+      "diff_cost": -750.1,
+      "diff_gap_pp": -4.6162
+    },
+    {
+      "dataset": "RG",
+      "instance": "balanced_n_25_r_625_0",
+      "nodes": 25,
+      "arcs": 600,
+      "relations": 625,
+      "bks": 20271.67,
+      "grasp_cost": 20962.36,
+      "grasp_gap": 3.4072,
+      "grasp_iters": 8,
+      "ails_cost": 18945.99,
+      "ails_gap": -6.5396,
+      "ails_iters": 587,
+      "ails_mip": 9,
+      "ails_pr": 290,
+      "diff_cost": -2016.37,
+      "diff_gap_pp": -9.9468
+    },
+    {
+      "dataset": "RG",
+      "instance": "decrease_n_10_r_100_0",
+      "nodes": 10,
+      "arcs": 90,
+      "relations": 100,
+      "bks": 12023.76,
+      "grasp_cost": 12023.76,
+      "grasp_gap": 0.0,
+      "grasp_iters": 567,
+      "ails_cost": 12023.76,
+      "ails_gap": 0.0,
+      "ails_iters": 14833,
+      "ails_mip": 264,
+      "ails_pr": 7329,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "RG",
+      "instance": "decrease_n_15_r_225_0",
+      "nodes": 15,
+      "arcs": 210,
+      "relations": 225,
+      "bks": 11320.95,
+      "grasp_cost": 11320.95,
+      "grasp_gap": 0.0,
+      "grasp_iters": 39,
+      "ails_cost": 11320.95,
+      "ails_gap": 0.0,
+      "ails_iters": 2164,
+      "ails_mip": 31,
+      "ails_pr": 1046,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "RG",
+      "instance": "decrease_n_20_r_400_0",
+      "nodes": 20,
+      "arcs": 380,
+      "relations": 400,
+      "bks": 17472.94,
+      "grasp_cost": 16795.22,
+      "grasp_gap": -3.8787,
+      "grasp_iters": 11,
+      "ails_cost": 16621.73,
+      "ails_gap": -4.8716,
+      "ails_iters": 1309,
+      "ails_mip": 15,
+      "ails_pr": 630,
+      "diff_cost": -173.49,
+      "diff_gap_pp": -0.9929
+    },
+    {
+      "dataset": "RG",
+      "instance": "decrease_n_25_r_625_0",
+      "nodes": 25,
+      "arcs": 600,
+      "relations": 625,
+      "bks": 20152.59,
+      "grasp_cost": 21579.99,
+      "grasp_gap": 7.083,
+      "grasp_iters": 8,
+      "ails_cost": 18139.48,
+      "ails_gap": -9.9893,
+      "ails_iters": 592,
+      "ails_mip": 9,
+      "ails_pr": 293,
+      "diff_cost": -3440.51,
+      "diff_gap_pp": -17.0723
+    },
+    {
+      "dataset": "RG",
+      "instance": "increase_n_10_r_100_0",
+      "nodes": 10,
+      "arcs": 90,
+      "relations": 100,
+      "bks": 9454.67,
+      "grasp_cost": 9454.67,
+      "grasp_gap": -0.0,
+      "grasp_iters": 304,
+      "ails_cost": 9454.67,
+      "ails_gap": -0.0,
+      "ails_iters": 15172,
+      "ails_mip": 224,
+      "ails_pr": 7388,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "RG",
+      "instance": "increase_n_15_r_225_0",
+      "nodes": 15,
+      "arcs": 210,
+      "relations": 225,
+      "bks": 13178.26,
+      "grasp_cost": 13178.26,
+      "grasp_gap": -0.0,
+      "grasp_iters": 96,
+      "ails_cost": 13178.26,
+      "ails_gap": -0.0,
+      "ails_iters": 4347,
+      "ails_mip": 66,
+      "ails_pr": 2130,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    },
+    {
+      "dataset": "RG",
+      "instance": "increase_n_20_r_400_0",
+      "nodes": 20,
+      "arcs": 380,
+      "relations": 400,
+      "bks": 16379.05,
+      "grasp_cost": 17478.99,
+      "grasp_gap": 6.7155,
+      "grasp_iters": 43,
+      "ails_cost": 16379.05,
+      "ails_gap": 0.0,
+      "ails_iters": 1235,
+      "ails_mip": 25,
+      "ails_pr": 613,
+      "diff_cost": -1099.94,
+      "diff_gap_pp": -6.7155
+    },
+    {
+      "dataset": "RG",
+      "instance": "increase_n_25_r_625_0",
+      "nodes": 25,
+      "arcs": 600,
+      "relations": 625,
+      "bks": 19205.94,
+      "grasp_cost": 19205.94,
+      "grasp_gap": 0.0,
+      "grasp_iters": 12,
+      "ails_cost": 19205.94,
+      "ails_gap": 0.0,
+      "ails_iters": 434,
+      "ails_mip": 9,
+      "ails_pr": 215,
+      "diff_cost": 0.0,
+      "diff_gap_pp": 0.0
+    }
+  ],
+  "seeds_summary": {
+    "grf9": {
+      "bks": 193.43,
+      "grasp_cost": {
+        "n": 5,
+        "mean": 199.44,
+        "std": 1.2868,
+        "median": 199.78,
+        "q1": 198.6,
+        "q3": 200.36,
+        "iqr": 1.76,
+        "min": 197.67,
+        "max": 200.79
+      },
+      "ails_cost": {
+        "n": 5,
+        "mean": 190.468,
+        "std": 1.826,
+        "median": 190.15,
+        "q1": 190.09,
+        "q3": 192.0,
+        "iqr": 1.91,
+        "min": 187.77,
+        "max": 192.33
+      },
+      "grasp_gap": {
+        "n": 5,
+        "mean": 3.1071,
+        "std": 0.6652,
+        "median": 3.2828,
+        "q1": 2.6728,
+        "q3": 3.5827,
+        "iqr": 0.9099,
+        "min": 2.192,
+        "max": 3.805
+      },
+      "ails_gap": {
+        "n": 5,
+        "mean": -1.5313,
+        "std": 0.944,
+        "median": -1.6957,
+        "q1": -1.7267,
+        "q3": -0.7393,
+        "iqr": 0.9874,
+        "min": -2.9261,
+        "max": -0.5687
+      },
+      "anytime_curves": {
+        "GRASP": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": 4.8028,
+            "found_frac": 0.4
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": 5.0871,
+            "found_frac": 0.8
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 4.4936,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 3.6344,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 3.318,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 3.1071,
+            "found_frac": 1.0
+          }
+        ],
+        "A-ILS-PR": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": -0.8996,
+            "found_frac": 0.2
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": -0.1396,
+            "found_frac": 1.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": -0.2554,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": -1.1725,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": -1.4031,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": -1.5313,
+            "found_frac": 1.0
+          }
+        ]
+      }
+    },
+    "grf15": {
+      "bks": 286.13,
+      "grasp_cost": {
+        "n": 5,
+        "mean": 296.992,
+        "std": 2.8854,
+        "median": 295.4,
+        "q1": 295.16,
+        "q3": 299.64,
+        "iqr": 4.48,
+        "min": 294.21,
+        "max": 300.55
+      },
+      "ails_cost": {
+        "n": 5,
+        "mean": 289.442,
+        "std": 1.6899,
+        "median": 289.67,
+        "q1": 289.56,
+        "q3": 289.88,
+        "iqr": 0.32,
+        "min": 286.72,
+        "max": 291.38
+      },
+      "grasp_gap": {
+        "n": 5,
+        "mean": 3.7962,
+        "std": 1.0084,
+        "median": 3.2398,
+        "q1": 3.1559,
+        "q3": 4.7216,
+        "iqr": 1.5657,
+        "min": 2.8239,
+        "max": 5.0397
+      },
+      "ails_gap": {
+        "n": 5,
+        "mean": 1.1575,
+        "std": 0.5906,
+        "median": 1.2372,
+        "q1": 1.1988,
+        "q3": 1.3106,
+        "iqr": 0.1118,
+        "min": 0.2062,
+        "max": 1.8348
+      },
+      "anytime_curves": {
+        "GRASP": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 5.3626,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 4.6566,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 3.8416,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 3.7962,
+            "found_frac": 1.0
+          }
+        ],
+        "A-ILS-PR": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": 4.6366,
+            "found_frac": 0.6
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 1.6852,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 1.6852,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 1.5427,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 1.1575,
+            "found_frac": 1.0
+          }
+        ]
+      }
+    },
+    "grf18": {
+      "bks": 78.65,
+      "grasp_cost": {
+        "n": 5,
+        "mean": 82.226,
+        "std": 2.4904,
+        "median": 82.29,
+        "q1": 79.76,
+        "q3": 84.7,
+        "iqr": 4.94,
+        "min": 79.68,
+        "max": 84.7
+      },
+      "ails_cost": {
+        "n": 5,
+        "mean": 82.686,
+        "std": 2.0945,
+        "median": 81.87,
+        "q1": 81.49,
+        "q3": 82.39,
+        "iqr": 0.9,
+        "min": 81.32,
+        "max": 86.36
+      },
+      "grasp_gap": {
+        "n": 5,
+        "mean": 4.5467,
+        "std": 3.1665,
+        "median": 4.6281,
+        "q1": 1.4113,
+        "q3": 7.6923,
+        "iqr": 6.281,
+        "min": 1.3096,
+        "max": 7.6923
+      },
+      "ails_gap": {
+        "n": 5,
+        "mean": 5.1316,
+        "std": 2.6631,
+        "median": 4.0941,
+        "q1": 3.6109,
+        "q3": 4.7552,
+        "iqr": 1.1443,
+        "min": 3.3948,
+        "max": 9.8029
+      },
+      "anytime_curves": {
+        "GRASP": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 9.7807,
+            "found_frac": 0.8
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 6.6561,
+            "found_frac": 0.8
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 6.3414,
+            "found_frac": 0.8
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 5.356,
+            "found_frac": 0.8
+          }
+        ],
+        "A-ILS-PR": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": 19.5397,
+            "found_frac": 1.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 9.9148,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 5.6402,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 5.6402,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 5.1316,
+            "found_frac": 1.0
+          }
+        ]
+      }
+    },
+    "grf114": {
+      "bks": 60.89,
+      "grasp_cost": {
+        "n": 5,
+        "mean": 61.13,
+        "std": 0.0851,
+        "median": 61.14,
+        "q1": 61.07,
+        "q3": 61.16,
+        "iqr": 0.09,
+        "min": 61.03,
+        "max": 61.25
+      },
+      "ails_cost": {
+        "n": 5,
+        "mean": 60.682,
+        "std": 0.0864,
+        "median": 60.67,
+        "q1": 60.67,
+        "q3": 60.71,
+        "iqr": 0.04,
+        "min": 60.56,
+        "max": 60.8
+      },
+      "grasp_gap": {
+        "n": 5,
+        "mean": 0.3941,
+        "std": 0.1398,
+        "median": 0.4106,
+        "q1": 0.2956,
+        "q3": 0.4434,
+        "iqr": 0.1478,
+        "min": 0.2299,
+        "max": 0.5912
+      },
+      "ails_gap": {
+        "n": 5,
+        "mean": -0.3416,
+        "std": 0.142,
+        "median": -0.3613,
+        "q1": -0.3613,
+        "q3": -0.2956,
+        "iqr": 0.0657,
+        "min": -0.542,
+        "max": -0.1478
+      },
+      "anytime_curves": {
+        "GRASP": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 0.9624,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 0.6306,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 0.4171,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 0.3942,
+            "found_frac": 1.0
+          }
+        ],
+        "A-ILS-PR": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": 0.0411,
+            "found_frac": 0.4
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": -0.0723,
+            "found_frac": 1.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": -0.2069,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": -0.2628,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": -0.2759,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": -0.3416,
+            "found_frac": 1.0
+          }
+        ]
+      }
+    },
+    "grf127": {
+      "bks": 100.97,
+      "grasp_cost": {
+        "n": 5,
+        "mean": 101.534,
+        "std": 0.3662,
+        "median": 101.29,
+        "q1": 101.28,
+        "q3": 101.78,
+        "iqr": 0.5,
+        "min": 101.26,
+        "max": 102.06
+      },
+      "ails_cost": {
+        "n": 5,
+        "mean": 100.906,
+        "std": 0.0598,
+        "median": 100.89,
+        "q1": 100.88,
+        "q3": 100.92,
+        "iqr": 0.04,
+        "min": 100.84,
+        "max": 101.0
+      },
+      "grasp_gap": {
+        "n": 5,
+        "mean": 0.5586,
+        "std": 0.3626,
+        "median": 0.3169,
+        "q1": 0.307,
+        "q3": 0.8022,
+        "iqr": 0.4952,
+        "min": 0.2872,
+        "max": 1.0795
+      },
+      "ails_gap": {
+        "n": 5,
+        "mean": -0.0634,
+        "std": 0.0593,
+        "median": -0.0792,
+        "q1": -0.0891,
+        "q3": -0.0495,
+        "iqr": 0.0396,
+        "min": -0.1288,
+        "max": 0.0297
+      },
+      "anytime_curves": {
+        "GRASP": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 2.6245,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 0.82,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 0.5962,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 0.5586,
+            "found_frac": 1.0
+          }
+        ],
+        "A-ILS-PR": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": 1.1885,
+            "found_frac": 1.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 0.9924,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": -0.0258,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": -0.0535,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": -0.0634,
+            "found_frac": 1.0
+          }
+        ]
+      }
+    },
+    "grf134": {
+      "bks": 130.61,
+      "grasp_cost": {
+        "n": 5,
+        "mean": 132.116,
+        "std": 2.2792,
+        "median": 131.29,
+        "q1": 131.03,
+        "q3": 131.75,
+        "iqr": 0.72,
+        "min": 130.41,
+        "max": 136.1
+      },
+      "ails_cost": {
+        "n": 5,
+        "mean": 130.084,
+        "std": 0.0862,
+        "median": 130.06,
+        "q1": 130.05,
+        "q3": 130.12,
+        "iqr": 0.07,
+        "min": 129.98,
+        "max": 130.21
+      },
+      "grasp_gap": {
+        "n": 5,
+        "mean": 1.1531,
+        "std": 1.745,
+        "median": 0.5206,
+        "q1": 0.3216,
+        "q3": 0.8728,
+        "iqr": 0.5512,
+        "min": -0.1531,
+        "max": 4.2034
+      },
+      "ails_gap": {
+        "n": 5,
+        "mean": -0.4028,
+        "std": 0.066,
+        "median": -0.4211,
+        "q1": -0.4288,
+        "q3": -0.3752,
+        "iqr": 0.0536,
+        "min": -0.4824,
+        "max": -0.3063
+      },
+      "anytime_curves": {
+        "GRASP": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 4.626,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": 2.2418,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": 1.1699,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": 1.1531,
+            "found_frac": 1.0
+          }
+        ],
+        "A-ILS-PR": [
+          {
+            "time": 1.0,
+            "mean_gap_pct": null,
+            "found_frac": 0.0
+          },
+          {
+            "time": 2.0,
+            "mean_gap_pct": 0.9509,
+            "found_frac": 1.0
+          },
+          {
+            "time": 4.0,
+            "mean_gap_pct": 0.245,
+            "found_frac": 1.0
+          },
+          {
+            "time": 8.0,
+            "mean_gap_pct": -0.3828,
+            "found_frac": 1.0
+          },
+          {
+            "time": 12.0,
+            "mean_gap_pct": -0.3951,
+            "found_frac": 1.0
+          },
+          {
+            "time": 15.0,
+            "mean_gap_pct": -0.4027,
+            "found_frac": 1.0
+          }
+        ]
+      }
+    }
+  }
+}
