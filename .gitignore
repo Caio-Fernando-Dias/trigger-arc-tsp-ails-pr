@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# C++ compiled libraries and binaries
+*.so
+*.o
+*.a
+src/*.so
+
+# Large raw instances (>100MB; stored as .txt.gz for GitHub limits, decompressed automatically)
+instancias/C1/grf15.txt
+instancias/C1/grf16.txt
+
+# System / IDE
+.DS_Store
+.vscode/
+.idea/
