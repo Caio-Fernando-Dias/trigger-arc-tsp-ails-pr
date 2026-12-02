@@ -1,5 +1,7 @@
 # Meta-heurística A-ILS-PR para o Trigger Arc TSP (Etapa 3)
 
+![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white) ![Google OR-Tools](https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+
 Este diretório contém a implementação da heurística própria **A-ILS-PR** (*Adaptive Iterated Local Search with Path Relinking, Prefix-Cached VND and Elite Trigger-Memory MIP*) desenvolvida na Etapa 3 para o **Trigger Arc Traveling Salesman Problem (TATSP)**, bem como a implementação de referência da Etapa 2 (**GRASP** de Salvà Soler & de Lambertye, 2025) e os scripts de experimentação estatística pareada.
 
 ## Tecnologias Utilizadas
