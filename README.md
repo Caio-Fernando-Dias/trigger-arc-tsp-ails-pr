@@ -2,6 +2,14 @@
 
 Este diretório contém a implementação da heurística própria **A-ILS-PR** (*Adaptive Iterated Local Search with Path Relinking, Prefix-Cached VND and Elite Trigger-Memory MIP*) desenvolvida na Etapa 3 para o **Trigger Arc Traveling Salesman Problem (TATSP)**, bem como a implementação de referência da Etapa 2 (**GRASP** de Salvà Soler & de Lambertye, 2025) e os scripts de experimentação estatística pareada.
 
+## Tecnologias Utilizadas
+
+- **Núcleo Computacional**: **C++20** (compilado com `g++ -std=c++20 -O3 -march=native` via **GNU Make** para biblioteca compartilhada `src/libta_tsp_core.so`)
+- **Ponte Nativa & Orquestração**: **Python 3.12+** com **`ctypes`** para invocação direta de buffers em memória sem cópia extra
+- **Otimização Exata & Subproblemas**: **Google OR-Tools** (`>= 9.10.0`) — **CP-SAT** (geração de pool de rotas ATSP na construção e *baseline* exato) e **SCIP** (formulação MIP)
+- **Computação Numérica & Estatística**: **NumPy** (`>= 2.0.0`) e **SciPy** (`>= 1.14.0`, testes pareados não-paramétricos de Wilcoxon *signed-rank*)
+- **Visualização & Portabilidade**: gráficos vetoriais **SVG** gerados nativamente e **Docker** (`python:3.12-slim`) para execução reprodutível
+
 ## Estrutura do Projeto
 
 - `src/ta_tsp_core.cpp`: Núcleo computacional em **C++20** compilado para biblioteca compartilhada (`ta_tsp_core.so`), incluindo:
